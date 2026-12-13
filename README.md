@@ -49,7 +49,7 @@ I'm in the final phase of my **M.Sc. in AI Engineering at Universität Passau**,
 ## 🎓 Master's Thesis
 
 > ### Knowledge Tracing as a Controlled Dynamical System
-> **Universität Passau** · Supervisor: **Prof. Dr. Fabian Wirth**
+> **Universität Passau** · Supervisor: **[Prof. Dr. Fabian Wirth](https://scholar.google.com/citations?user=GPXp0s0AAAAJ&hl=de)**
 >
 > Knowledge tracing estimates what a learner knows from the way they answer over time. This thesis models the learner's knowledge state as a **dynamical system** and the choice of learning content as its **control input**, bringing tools from control theory to the question of *how to steer a student toward mastery as efficiently as possible*.
 
