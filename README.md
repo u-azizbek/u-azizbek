@@ -4,9 +4,13 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Big+Data+Analyst+%40+UniCredit+%E2%80%94+HypoVereinsbank;M.Sc.+AI+Engineering+%40+Universit%C3%A4t+Passau;Thesis%3A+Knowledge+Tracing+as+a+Controlled+Dynamical+System;Building+NeuroEducation+%E2%80%94+cognitive+AI+for+learning)](https://github.com/u-azizbek)
 
-<img src="https://img.shields.io/badge/LinkedIn-Azizbek%20Urmonov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/azizbek-urmonov/"><img src="https://img.shields.io/badge/LinkedIn-Azizbek%20Urmonov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:a.urmonov28@gmail.com"><img src="https://img.shields.io/badge/Email-a.urmonov28%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Based%20in-Munich%2C%20Germany-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<br/>
+<a href="https://neuroeducation.uz/"><img src="https://img.shields.io/badge/NeuroEducation-neuroeducation.uz-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.youtube.com/@neuroeduz"><img src="https://img.shields.io/badge/YouTube-@neuroeduz-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<a href="https://www.instagram.com/neuroeduz/"><img src="https://img.shields.io/badge/Instagram-@neuroeduz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
 </div>
 
@@ -59,6 +63,8 @@ I'm in the final phase of my **M.Sc. in AI Engineering at Universität Passau**,
 
 **A cognitive, AI-powered learning platform built on neuroscientific methods.**
 
+🌐 **[neuroeducation.uz](https://neuroeducation.uz/)** · ▶️ [YouTube](https://www.youtube.com/@neuroeduz) · 📸 [Instagram](https://www.instagram.com/neuroeduz/)
+
 - Full-stack, **multi-tenant Learning Management System** built with React, FastAPI and PostgreSQL
 - **AI-driven performance tracking** that captures fine-grained interaction signals to estimate a learner's **cognitive load**
 - Rooted in two years of teaching: as a calculus instructor I prepared **100+ students** for competitive exams, and **36** of them earned scholarships to Inha University in Tashkent
@@ -88,7 +94,7 @@ I'm in the final phase of my **M.Sc. in AI Engineering at Universität Passau**,
 
 | Project | What it does | Stack | Link |
 |:--------|:-------------|:-----:|:----:|
-| **NeuroEducation** | Multi-tenant LMS with AI-based cognitive-load tracking | <img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres" height="28" /> | 🔒 Private |
+| **NeuroEducation** | Multi-tenant LMS with AI-based cognitive-load tracking | <img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres" height="28" /> | [🔗 Live](https://neuroeducation.uz/) |
 | **Scrabble Move Predictor** | Computer-vision pipeline that reads a Scrabble board from a photo (**80%+ accuracy**) and recommends the best move | <img src="https://skillicons.dev/icons?i=python,pytorch,opencv" height="28" /> | [📂 Code](https://github.com/u-azizbek/scrabble-move-predictor) |
 | **Food Detection** | End-to-end image classifier (food / not food) with a fine-tuned **EfficientNet-Lite**, optimised for low-latency mobile inference | <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" height="28" /> | [📂 Code](https://github.com/u-azizbek/food-detection) |
 | **ML Projects** | A collection of classical and deep-learning experiments | <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch" height="28" /> | [📂 Code](https://github.com/u-azizbek/ml-projects) |
