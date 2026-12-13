@@ -95,7 +95,7 @@ I'm in the final phase of my **M.Sc. in AI Engineering at Universität Passau**,
 | Project | What it does | Stack | Link |
 |:--------|:-------------|:-----:|:----:|
 | **NeuroEducation** | Multi-tenant LMS with AI-based cognitive-load tracking | <img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres" height="28" /> | [🔗 Live](https://neuroeducation.uz/) |
-| **Scrabble Move Predictor** | Computer-vision pipeline that reads a Scrabble board from a photo (**80%+ accuracy**) and recommends the best move | <img src="https://skillicons.dev/icons?i=python,pytorch,opencv" height="28" /> | [📂 Code](https://github.com/u-azizbek/scrabble-move-predictor) |
+| **Scrabble Move Predictor** | Computer-vision pipeline that reads a Scrabble board from a photo, recognises every tile with an **OpenCV KNN** classifier (**80%+ accuracy**) and scores the move automatically | <img src="https://skillicons.dev/icons?i=python,opencv" height="28" /><br/><sub>OpenCV · KNN</sub> | [📂 Code](https://github.com/u-azizbek/scrabble-move-predictor) |
 | **Food Detection** | End-to-end image classifier (food / not food) with a fine-tuned **EfficientNet-Lite**, optimised for low-latency mobile inference | <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" height="28" /> | [📂 Code](https://github.com/u-azizbek/food-detection) |
 | **ML Projects** | A collection of classical and deep-learning experiments | <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch" height="28" /> | [📂 Code](https://github.com/u-azizbek/ml-projects) |
 | **Manim Lab** | Mathematical animations for teaching, built with Manim | <img src="https://skillicons.dev/icons?i=python,latex" height="28" /> | [📂 Code](https://github.com/u-azizbek/Manim-Lab) |
